@@ -1,8 +1,2 @@
 Welcome to the rfw.vaadin wiki!
 
-
-Página de Teste
-
-* Como será?
-** [[Funcionamento]]
-![imagemsapata](https://github.com/rodrigogml/rfw.vaadin/assets/49695591/4ba04346-6c80-40f9-b87f-7e1ad02be940)
